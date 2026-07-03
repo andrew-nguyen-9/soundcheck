@@ -1,13 +1,15 @@
 # ROADMAP.md — Soundcheck Phases
 
 A bird's-eye view of every phase. Detail for the active phase lives in
-`docs/planning/v[p]/PLAN.md`. The operating model is `docs/WORKFLOW.md`.
+`docs/planning/v[p]/PLAN.md`; shipped phases' plans live in git history.
+The operating model is `docs/WORKFLOW.md`.
 
 | Phase | Version | Theme | State |
 |-------|---------|-------|-------|
 | 1 | `v1.0.0` | Initial build — Lollapalooza, pipeline, 3 page templates, Supabase wiring | **Frozen / archived** (`docs/archive/v1/`) |
 | 2 | `v2.0.0` | Productionize + reinvent — deploy, Spotify, accurate data, bold redesign, PWA, killer features | **Shipped / archived** (`docs/archive/v2/`) |
-| 3 | `v3.x` | Scale + intelligence — 200+ festivals, search at scale, accounts, recommendations, personalization | **Planned** → `docs/planning/v3/PLAN.md` (14 segments) |
+| 3 | `v3.0.0` | Scale + intelligence — 200+ festivals, search at scale, accounts, recommendations, personalization | **Shipped** (tag `v3.0.0`; plan in git history) |
+| 4 | `v4.x` | UX, accessibility, pipeline & wallpaper overhaul — 9 areas | **Shipped** (merged to `main`, PR #8; plan in git history) |
 
 ---
 
@@ -20,10 +22,10 @@ A bird's-eye view of every phase. Detail for the active phase lives in
 - Spotify embeds (auth-free iframes) only; no real Spotify API integration yet.
 - Lives in nested `festival-analyzer/`; repo root cluttered with stray artifacts.
 
-## v2.x — productionize + reinvent (active)
+## v2.x — productionize + reinvent (shipped)
 
 Foundation-first, then redesign, then killer features. Twelve segments,
-dependency-ordered. Full breakdown in `docs/planning/v2/PLAN.md`.
+dependency-ordered. Full breakdown in `docs/archive/v2/PLAN.md`.
 
 ```
 v2.0  Foundation        flatten repo, clean, .github/Vercel, first live deploy   ✅ done
@@ -43,15 +45,14 @@ v2.11 Phase finalize     square portrait + per-day playlists + postcss; close ga
 **Progress:** v2.0–v2.11 complete (12 of 12) — phase **shipped as v2.0.0** and
 merged to `main`. The deploy/secret/browser-gated checks (live Lighthouse/Web
 Vitals, `/canary`, PWA install, full Spotify e2e, prod artist-slug verification)
-were merged-then-tracked as post-ship follow-ups in
-[`docs/brainstorm/v3-backlog.md`](./brainstorm/v3-backlog.md). The v2 close-out
-record (PLAN, PHASE_QA, audits) is archived under
+were merged-then-tracked as post-ship follow-ups in the v3 backlog (git
+history). The v2 close-out record (PLAN, PHASE_QA, audits) is archived under
 [`docs/archive/v2/`](./archive/v2/).
 
-## v3.x — scale + intelligence (planned)
+## v3.x — scale + intelligence (shipped as `v3.0.0`)
 
-Full breakdown in [`docs/planning/v3/PLAN.md`](./planning/v3/PLAN.md) — **14
-dependency-ordered segments** (v3.0–v3.13). North star: v2 made one festival
+**14 dependency-ordered segments** (v3.0–v3.13); plan in git history.
+North star: v2 made one festival
 excellent; v3 makes 200+ festivals excellent and makes the product smart about
 each user.
 
@@ -72,6 +73,9 @@ v3.12 Deploy-gated verification          v2 carryover (Lighthouse/canary/PWA/Spo
 v3.13 Phase finalize                     close gates → merge to main, tag v3.0.0, seed v4
 ```
 
-Seed + carried-over follow-ups: [`docs/brainstorm/v3-backlog.md`](./brainstorm/v3-backlog.md).
-Open decisions (auth provider, source strategy, recs approach, notification
-channel, festival scope) are flagged in the PLAN for the v3 kickoff.
+## v4.x — UX, accessibility, pipeline & wallpaper overhaul (shipped)
+
+Nine areas run as a Ralph loop, all merged to `main` (PR #8): artist pipeline,
+festival data quality, header light/dark, accessibility panel, homepage,
+festival page, footer, search, wallpaper rebuild. Plan + loop state in git
+history.

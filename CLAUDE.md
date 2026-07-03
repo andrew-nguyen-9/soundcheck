@@ -3,12 +3,12 @@
 This file instructs Claude Code on how to work in this repository.
 
 > **Working model (read first):** all work follows the phase → segment → task
-> model in [`docs/WORKFLOW.md`](./docs/WORKFLOW.md). **v2 shipped as `v2.0.0`**
-> (archived under [`docs/archive/v2/`](./docs/archive/v2/)). The next phase is
-> **v3** — stub at [`docs/planning/v3/PLAN.md`](./docs/planning/v3/PLAN.md),
-> backlog seed at [`docs/brainstorm/v3-backlog.md`](./docs/brainstorm/v3-backlog.md);
-> cut the v3 phase branch off `main` before starting work. Phases:
-> [`docs/ROADMAP.md`](./docs/ROADMAP.md). Docs index: [`docs/README.md`](./docs/README.md).
+> model in [`docs/WORKFLOW.md`](./docs/WORKFLOW.md). **v2 shipped as `v2.0.0`**,
+> **v3 shipped as `v3.0.0`**, **v4** (UX/a11y/pipeline/wallpaper overhaul) is
+> merged to `main`. No active phase plan — before starting the next phase, write
+> `docs/planning/v[p]/PLAN.md` and cut the phase branch off `main` (shipped
+> plans live in git history). Phases: [`docs/ROADMAP.md`](./docs/ROADMAP.md).
+> Docs index: [`docs/README.md`](./docs/README.md).
 
 ---
 
@@ -80,7 +80,7 @@ to 200+ festivals.
 ## Tooling
 
 - **Token efficiency:** RTK (auto via hook), caveman + ponytail modes on by default.
-- **Code navigation:** graphify (`graphify-out/`), context7 for library docs.
+- **Code navigation:** serena, context7 for library docs.
 - **QA/review:** `/qa`, `/code-review` (`ultra` for risky work), `/design-review`, chrome-devtools, playwright.
 - **Deploy:** Vercel (config in v2.0).
 

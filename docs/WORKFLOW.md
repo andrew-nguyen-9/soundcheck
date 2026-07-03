@@ -92,7 +92,7 @@ Segments merge into it over time. Close the phase with these gates, in order:
 | Commit / PR | `/ce-commit`, `/ce-commit-push-pr` |
 | Branch cleanup | `/clean_gone`, `/ce-clean-gone-branches` |
 | Token efficiency | RTK (auto via hook), caveman + ponytail modes |
-| Symbol navigation | graphify (`graphify-out/`), context7 for library docs |
+| Symbol navigation | serena, context7 for library docs |
 
 ---
 
