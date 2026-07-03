@@ -26,6 +26,12 @@ next-env.d.ts
 .DS_Store
 *.log
 .gstack/
+.orchestrator/
+.pytest_cache/
+.ruff_cache/
+.lighthouseci/
+coverage/
+dist/
 
 # Serena MCP
 .serena/
